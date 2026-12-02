@@ -7,7 +7,7 @@ export default function Home() {
         <>
             <section className="hero home-hero">
                 <img
-                    src="/image/home.jpg"
+                    src="{`${import.meta.env.BASE_URL}/image/home.jpg`}"
                     alt="Hooprix Technologies workspace"
                     className="hero-bg"
                 />

@@ -37,28 +37,28 @@ export default function Services() {
                         icon={<FaCode />}
                         title="Business Websites"
                         desc="Clean landing pages and company websites that help you look professional online."
-                        img="/image/web_development.jpeg"
+                        img="{`${import.meta.env.BASE_URL}/image/web_development.jpeg`}"
                     />
 
                     <Card
                         icon={<FaMobileAlt />}
                         title="MVP Apps"
                         desc="Simple mobile apps and startup MVPs built in small, clear phases."
-                        img="/image/app_development.jpg"
+                        img="{`${import.meta.env.BASE_URL}/image/app_development.jpg`}"
                     />
 
                     <Card
                         icon={<FaChartLine />}
                         title="Launch Support"
                         desc="Basic SEO, social media, and launch content to help you reach first users."
-                        img="/image/digital_marketing.jpg"
+                        img="{`${import.meta.env.BASE_URL}/image/digital_marketing.jpg`}"
                     />
 
                     <Card
                         icon={<FaRobot />}
                         title="Automation & AI"
                         desc="Lightweight automation and AI features that save time on repetitive tasks."
-                        img="/image/ai_solution.jpg"
+                        img="{`${import.meta.env.BASE_URL}/image/ai_solution.jpg`}"
                     />
                 </div>
             </div>

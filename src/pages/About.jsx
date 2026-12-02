@@ -41,7 +41,7 @@ export default function About() {
 
                     <div className="about-image">
                         <img
-                            src="/image/about.jpg"
+                            src="{`${import.meta.env.BASE_URL}/image/about.jpg`}"
                             alt="Hooprix team planning product strategy"
                         />
                     </div>
