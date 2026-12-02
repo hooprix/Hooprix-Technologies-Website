@@ -21,7 +21,7 @@ export default function Header() {
             <Link to="/" className="logo-link" aria-label="Go to home page">
                 <div className="logo-container">
                     <img
-                        src="/image/Hooprix_Logo.jpg"
+                        src={`${import.meta.env.BASE_URL}image/Hooprix_Logo.jpg`}
                         alt="Hooprix Technologies Logo"
                         className="logo"
                     />
