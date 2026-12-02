@@ -128,7 +128,7 @@ export default function Careers() {
                     </div>
                     <img
                         className="careers-image"
-                        src="{`${import.meta.env.BASE_URL}/image/job-searching.jpg`}"
+                        src={`${import.meta.env.BASE_URL}image/job-searching.jpg`}
                         alt="A team collaborating on product ideas"
                     />
                 </header>
